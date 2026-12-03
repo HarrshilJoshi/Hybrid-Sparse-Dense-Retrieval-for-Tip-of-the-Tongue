@@ -1,0 +1,278 @@
+{
+  "results_table": [
+    {
+      "system": "E1: BM25 (Pyserini)",
+      "ndcg@1000": 0.13713594171292112,
+      "mrr@1000": 0.08261481485304469,
+      "recall@10": 0.14,
+      "recall@100": 0.25333333333333335,
+      "recall@1000": 0.44,
+      "delta_vs_e1": "Baseline",
+      "delta_vs_e4": "-0.0585 (p=0.0005***)"
+    },
+    {
+      "system": "E2: MiniLM (Doc-level)",
+      "ndcg@1000": 0.07727726669239246,
+      "mrr@1000": 0.03522110322997835,
+      "recall@10": 0.06666666666666667,
+      "recall@100": 0.16,
+      "recall@1000": 0.31333333333333335,
+      "delta_vs_e1": "-0.0599 (p=0.0029**)",
+      "delta_vs_e4": "-0.1183 (p=0.0000***)"
+    },
+    {
+      "system": "E3: BGE-M3 (Passage MAX)",
+      "ndcg@1000": 0.1395586497427488,
+      "mrr@1000": 0.07882480205036543,
+      "recall@10": 0.12666666666666668,
+      "recall@100": 0.26,
+      "recall@1000": 0.48,
+      "delta_vs_e1": "+0.0024 (p=0.9064)",
+      "delta_vs_e4": "-0.0560 (p=0.0005***)"
+    },
+    {
+      "system": "E4: BM25 + BGE-M3 Fixed RRF",
+      "ndcg@1000": 0.19560765982823247,
+      "mrr@1000": 0.1353158436402241,
+      "recall@10": 0.18666666666666668,
+      "recall@100": 0.35333333333333333,
+      "recall@1000": 0.5333333333333333,
+      "delta_vs_e1": "+0.0585 (p=0.0005***)",
+      "delta_vs_e4": "Champion"
+    },
+    {
+      "system": "Adaptive: Random Forest RRF",
+      "ndcg@1000": 0.18690739842728935,
+      "mrr@1000": 0.12370814417542426,
+      "recall@10": 0.16,
+      "recall@100": 0.34,
+      "recall@1000": 0.54,
+      "delta_vs_e1": "+0.0498 (p=0.0050**)",
+      "delta_vs_e4": "-0.0087 (p=0.2335)"
+    },
+    {
+      "system": "LTR-Standard (LambdaMART)",
+      "ndcg@1000": 0.17833475220844744,
+      "mrr@1000": 0.11192298586375828,
+      "recall@10": 0.2,
+      "recall@100": 0.3466666666666667,
+      "recall@1000": 0.52,
+      "delta_vs_e1": "+0.0412 (p=0.0117*)",
+      "delta_vs_e4": "-0.0173 (p=0.1771)"
+    },
+    {
+      "system": "LTR-ToT (+ Uncertainty)",
+      "ndcg@1000": 0.1780417712046642,
+      "mrr@1000": 0.11090398646022347,
+      "recall@10": 0.21333333333333335,
+      "recall@100": 0.34,
+      "recall@1000": 0.52,
+      "delta_vs_e1": "+0.0409 (p=0.0092**)",
+      "delta_vs_e4": "-0.0176 (p=0.1511)"
+    }
+  ],
+  "top_helped": [
+    {
+      "qid": "243",
+      "query_text": "Time movie I remember watching the trailer maybe a year ago I think the films maybe 4 years old. Everyone has like this timer on their arms which is basically how long they have to live. I think it\u2019s the currency in the film. The rich have way more time and can live forever basically. Anyway this rich guy who says he\u2019s lived long enough swaps his time with the main character. I can\u2019t really remember what else happens in the trailer I think he wants to free everyone from the timer thing.",
+      "gold_id": "29446866",
+      "bm25_rank": 513,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.11104171560089222,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.8889582843991077
+    },
+    {
+      "qid": "709",
+      "query_text": "Fantasy movie, kidnapped baby I saw this movie in the late 80\u2019s, or maybe even the early 90\u2019s\u2026I think I saw it on HBO, but it could have been VHS \u2013 I was at a friend\u2019s house and I was pretty young so I can\u2019t completely remember. This wizard guy steals a baby and his mother has to go find him and get him back through some crazy fantasy land. If she doesn\u2019t get him back by a certain time, the baby has to stay there forever\u2026.the woman keeps getting tricked by the wizard but she eventually outsmarts him and gets her baby back. It was kind of strange, and I\u2019ve never heard of it afterwards so it might have been low budget or something.",
+      "gold_id": "177906",
+      "bm25_rank": 65,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.16544255391905832,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.8345574460809417
+    },
+    {
+      "qid": "661",
+      "query_text": "British film (1970s?), where clues are found in old newsreel footage In this film someone searches for something via secret clues that are left in black and white newsreels from the 1930s (such as, I think, \u201cHop Picking in Kent\u201d). Each of the newsreels ends with the name of the next newsreel to find. I am not sure whether the protagonist ever finds what they want. It gets hectic and confusing\u2026 I remember one scene: the archive where they look for the film is an old underground government bunker situated in the middle of London, near Hyde Park.",
+      "gold_id": "2706186",
+      "bm25_rank": 21,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.22424382421757544,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.7757561757824245
+    },
+    {
+      "qid": "342",
+      "query_text": "Dead body in (church) bell I remember this movie\u2026 Pretty sure that it was an old Dracula movie. At the very beginning there\u2019s a man? is a little village, and he goes to ring the (church?) bell, and when he does, a dead woman\u2019s body falls out. Hope you can help.",
+      "gold_id": "2035081",
+      "bm25_rank": 16,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.24465054211822604,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.755349457881774
+    },
+    {
+      "qid": "743",
+      "query_text": "1960 style black and white sci-fi short series, made in 2000\u2019s? on ComCast On Demand I saw this approximately 2010-2012. Main character in a office building when aliens made of light attack. Style of the short series was 1960\u2019s retro black in white but done in 2000\u2019s. A NASA Orion era astronaut comes to the rescue, sent by I think a moon base? (not sure on that) who he has intermittent contact with. NASA astronaut comes with his gun full of bullets, apparently made of light only thing able to kill the light aliens. They have a adventure and at the end they disarm some bomb in a parking garage. Eventually they split paths. NASA is shown on Mercury? in conflict with someone else. While the man in the office gets a package with a bunch of the light bullets. This was in English. On a ComCast on Demand channel, somewhere in some independent? sci-fi channel.",
+      "gold_id": "32635420",
+      "bm25_rank": 9,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.3010299956639812,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.6989700043360187
+    },
+    {
+      "qid": "297",
+      "query_text": "Movie about drugs So the movie starts with two men driving a car filled with drugs, they pick up some kid then go to vegas. I remember the guy taking something and getting so high he sees dinosaurs.",
+      "gold_id": "5842075",
+      "bm25_rank": 8,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.31546487678572877,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.6845351232142712
+    },
+    {
+      "qid": "545",
+      "query_text": "Alien Invasion + English + Adult I watched this movie and remember parts of this \u2013 It is probably after 2000. Alien Invasion . Turns into girls. Tries to have sex with male characters in movie (Not Species). When kissed by aliens (Mouth to Mouth) the partner gets freezed. Lead girl is extremely hot (Now you know the reason) and wears specs. Thats all I remember. Help Appreciated and will remember you while jerking off . [ Just kiddin\u2019 ? ]",
+      "gold_id": "448181",
+      "bm25_rank": 6,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.3562071871080222,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.6437928128919779
+    },
+    {
+      "qid": "852",
+      "query_text": "Cheque I saw it probably after 2005, probably came out a bit before that. The first scene I remember is a man giving the boy who the\u00a0 films centred around a cheque for however much he wants I think. He later goes home and sets it up to get the money on the computer. He enters his name as what the computer is called. Later in the film it shows him with like a castle and all this stuff he bought with the money.",
+      "gold_id": "1039329",
+      "bm25_rank": 6,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.3562071871080222,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.6437928128919779
+    },
+    {
+      "qid": "621",
+      "query_text": "Boy uses machine becomes adult falls in love becomes boy again \u2013 not BIG The movie has 2 best friends who go to school together, one invents a machine to make fruit/vegetables really big (trying to solve world hunger I think) and the other friend then uses it on himself to become an adult. He then goes to the school and is mistaken for a teacher/head teacher? He falls in love with the teacher he had a crush on and she falls in love with him. Eventually he gets turned back into a teenage boy \u2013 but it all ends happily when she gets turned into a teenage school girl\u2026 and I think the genius best friend turns himself into an adult. I watched this in the early 90\u2019s so my guess is that it was made sometime from the mid 80\u2019s on.",
+      "gold_id": "18902861",
+      "bm25_rank": 4,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.43067655807339306,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.5693234419266069
+    },
+    {
+      "qid": "800",
+      "query_text": "Planet only occupied by lesbians due to evil man This movie was on USA back in the 90\u2019s. (I think). It\u2019s about a planet only occupied by women. The men have been extinct due to their violent ways for many centuries. Then a scientist creates a man in her laboratory and he soon is discovered.   What\u2019s the name of this movie?",
+      "gold_id": "21334072",
+      "bm25_rank": 4,
+      "e4_rank": 1,
+      "bm25_ndcg": 0.43067655807339306,
+      "e4_ndcg": 1.0,
+      "delta_ndcg": 0.5693234419266069
+    }
+  ],
+  "top_hurt": [
+    {
+      "qid": "973",
+      "query_text": "Guy shoots other guy with tiny gun hidden in underwear Ok, so all i remember from this movie is this one scene. A guy (possibly Brendan Gleeson, but since I\u2019ve tried looking up his movies, I\u2019m starting to doubt it\u2019s him) wants to kill another guy. Since he knows he\u2019s gonna get searched for weapons, he gets a very small gun and hides it in his underwear. He goes to see this guy then, and while they are sitting down and talking, he puts his hand down his pants. This guy looks at him funny (or asks him what he\u2019s doing, i don\u2019t remember exactly) and he just tells him he got an STD from a hooker or something like that. When he manages to adjust the gun properly he shoots the guy (don\u2019t remember if he actually kills him). Well that\u2019s all i remember. I will be very grateful if someone can figure out which movie this is, it\u2019s been killing me for weeks! Thanks in advance!",
+      "gold_id": "25102073",
+      "bm25_rank": 986,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.100533771245839,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.100533771245839
+    },
+    {
+      "qid": "285",
+      "query_text": "early 80s thriller Basics: American movie, in English, color, was on HBO in the early-mid 80s It was a thriller / suspense type movie. There was a guy holding hostages in a large white mansion. He negotiated with police who provided him with a means of escape (helicopter or boat?); however, the snipers were ready for him. When he made his getaway, he surrounded himself with hostages and covered the whole group with a large bed sheet as he crossed a huge green lawn outwitting the cops. I was unable to finish the movie, and I have been unable to remember the title for over 30 years. Please help!! I wish that I could remember more, but I was too young. Thanks all !!",
+      "gold_id": "4380331",
+      "bm25_rank": 790,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.10386875933127505,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.10386875933127505
+    },
+    {
+      "qid": "522",
+      "query_text": "Escape from past movie name??? Okay so watched this movie, probably in the 2012 or around that time. It was in english. The story was about a woman who has escape from something and she has taken a bus, she\u2019s changed her looks; short chestnut hair, glasses etc. She shifts to a beach side settlement, where she goes to a grocery and she meets a small kid(I\u2019m not sure is it was a girl or boy), then she meets the kids father. She rents a wooden cottage near the woods and she plans to paint it. She has a bicycle. She goes to the grocery to buy paint and she meets the kids father again. They become good friends (the guy is almost her age). He helps he paint her cottage and the floorboards break and they paint it pale yellow. They both fall in love with each other. And she frequently visits them and they all go on picnins and all. They show that she is very discreet about her past and they show a man looking for her and he tracks her down to the beach side settlement. After that I do not remember. I really want to watch that movie again, but I don\u2019t seem to recollect the name. So if you guys know any similar movie please let me know ? ? thank you",
+      "gold_id": "36181024",
+      "bm25_rank": 674,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.10639719868707066,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.10639719868707066
+    },
+    {
+      "qid": "900",
+      "query_text": "You are running\u2026 from yourselves! I saw this movie on TV in the last 60s or early 70s, it was in color I think. A man on the run from the law ends up hiding out in a small (Italian? French?) town, pretending to be a famous movie director.  He picks up a professional actor and actress, and much of the movie consists of him pretending to direct them in scenes, without revealing that he knows nothing of film. In one scene, he films them sitting at a cafe table.  When they ask what their lines are, has says that they have no lines \u2013 that the scene is about the modern people\u2019s inability to communicate.  So there is 5 minutes of then looking awkward. In another scene, he says he wants to film them running through the streets of the town.  When asked what their motivations are, he replies, \u201cYou are running\u2026. from yourselves!\u201d I remember this movie being very funny, and making fun of \u201cmethod acting\u201d and pretentious film critics. Any help appreciated, this has been bugging me for years ? !",
+      "gold_id": "442568",
+      "bm25_rank": 556,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.1096306885348829,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.1096306885348829
+    },
+    {
+      "qid": "580",
+      "query_text": "Zombie or Monster Horror Movie I remember this monster or zombie movie where a monster or zombie is going around biting and killing people and I remember the thing saw a group of cheerleaders training and it bit one of them on her bottom and she was running and screaming as well as the others but thats all i remember. I think its a popular movie",
+      "gold_id": "5651517",
+      "bm25_rank": 549,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.1098504211935314,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.1098504211935314
+    },
+    {
+      "qid": "872",
+      "query_text": "Horror/Slasher Babysitter movie help Okay, this one is going to be packed with random info. I saw this movie on television in the early 90\u2019s when I was 4-5 . The movie was in English and it was in color. I would say the movie is probably from somewhere in the early-to-mid 80\u2019s. A boy walks into a room and notices someone sleeping (or dead) and takes an item from them and walks out. He\u2019s shown to be the stereotypical nerd with glasses and a tucked in, button up shirt. There were scenes of him putting on headphones and tinkering around with what seemed to be a giant computer or radio system. In one class, a bully teases him and he makes a mixture in a beaker and pours it on the bully\u2019s arm. Turns out it was acid. Later on at home, the parents are going out and hire an older woman to babysit him and his sister. One scene has the woman pouring milk for her kitten and puts a box over it as its drinking, but later when she lifts up the box, the kitten is gone. I think the boy appears holding and petting it before her. The boy is shown in either the front yard or backyard, setting up a light sensor system. The bully shows up later, now with a bandaged hand and crosses the sensor, alerting the boy. I think they end up in the garage when the boy shows up with a sword and spiked helmet. A piece of wood or cardboard falls when they scuffle and the bully tries to push it forward but the boy stabs the sword through, killing the bully. Don\u2019t remember how it starts, but the boy and the babysitter fights and he ends up throwing her kitten into the fire. When she\u2019s crying over it, he knocks her out (i think). As she\u2019s on the ground, he gloats and pours alcohol/wine on her face/head. She gets up and I think they fight a bit more and she pushes him. He falls on top of the spiked helmet from earlier and crawls away. The parents come home and she doesn\u2019t respond to them and gets her bike to leave, all the while they\u2019re yelling that she drank all the alcohol. A closeup of the boy\u2019s face is seen staring off into space and we realize he is dead. A hand reaches for his glasses and we see the little sister putting them on. She sits herself down in front of the computer/radio and puts on headphones as the scene freezes and fades out.",
+      "gold_id": "21646685",
+      "bm25_rank": 536,
+      "e4_rank": 1001,
+      "bm25_ndcg": 0.11026843631490188,
+      "e4_ndcg": 0.0,
+      "delta_ndcg": -0.11026843631490188
+    },
+    {
+      "qid": "582",
+      "query_text": "Strange movie from 80\u2019s-early 90\u2019s Strange movie/tv show from a long time ago. I probably saw this in the late 90\u2019s, so I was super young. All I remember was a white male with blond hair sitting on the floor in the corner of a room. There were a bunch of bobble heads or figurines of some sort surrounding him. He looks terrified, tries to get up, grabs an American flag and the bobbleheads attack. You hear him scream and see a bead of blood on one of the bobble heads. Another scene ( maybe episode?) showed the same male going up against some alley wall , kind of fusing with the wall(I know, sounds crazy) while some force caused a bunch of needles to go shooting to the wall,kind of like stabbing him, but he\u2019s fused with the wall It\u2019s been driving me crazy for years",
+      "gold_id": "2883615",
+      "bm25_rank": 2,
+      "e4_rank": 5,
+      "bm25_ndcg": 0.6309297535714575,
+      "e4_ndcg": 0.38685280723454163,
+      "delta_ndcg": -0.2440769463369159
+    },
+    {
+      "qid": "190",
+      "query_text": "An artist\u2019s cat is hiding in the wall and he accidentally kills it A sculpter is trying to free his cat from the wall and kills it\u2026then he decides to make a sculpture out of it\u2026I think he sculpted human bodies too\u2026..older movie\u2026.that is all I really remember.",
+      "gold_id": "5590094",
+      "bm25_rank": 1,
+      "e4_rank": 2,
+      "bm25_ndcg": 1.0,
+      "e4_ndcg": 0.6309297535714575,
+      "delta_ndcg": -0.36907024642854247
+    },
+    {
+      "qid": "224",
+      "query_text": "Film about witchcraft but it\u2019s not \u201cThe Craft\u201d I\u2019m as certain as I can be this is not The Craft.  It\u2019s about some (teenage) girls, learning witch craft as a way to gain power in school.  The scene I remember was all the girls having dinner together, and the course is snails.  One of the girls (I think she was the \u201cput upon\u201d girl) shows her total disgust at the thought of snails and slugs.  Cue meaningful looks from the other girls.  She goes back to her room, and finds one slug in her bed.  It disappears, so she relaxes.  She goes to bed and suddenly she\u2019s covered in slugs and snails.  One goes inside her mouth and you see her biting down on it. This\u2019ll be an easy one for you guys, I\u2019m sure, but Googling just brings up \u201cThe Craft\u201d and \u201cSlugs\u201d.",
+      "gold_id": "24453695",
+      "bm25_rank": 1,
+      "e4_rank": 2,
+      "bm25_ndcg": 1.0,
+      "e4_ndcg": 0.6309297535714575,
+      "delta_ndcg": -0.36907024642854247
+    },
+    {
+      "qid": "630",
+      "query_text": "Pirate cartoon Way back when i saw a cartoon movie of three boys who somehow manage to travel back in time to the era of swashbuckling pirates and soon befriend them and a female pirate captain on the island of tortuga. Not 100% on the plot but i believe the time travelling relic may be a book.",
+      "gold_id": "33477611",
+      "bm25_rank": 1,
+      "e4_rank": 19,
+      "bm25_ndcg": 1.0,
+      "e4_ndcg": 0.23137821315975915,
+      "delta_ndcg": -0.7686217868402409
+    }
+  ]
+}

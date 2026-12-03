@@ -1,0 +1,69 @@
+{
+  "e7_rule_based": {
+    "best_params": {
+      "bm25_gap_thresh": 1.5,
+      "hedge_thresh": 3,
+      "alpha_high": 0.8,
+      "alpha_low": 0.2,
+      "default_alpha": 0.6
+    },
+    "train_metrics": {
+      "ndcg@1000": 0.13015070375851467,
+      "mrr@1000": 0.0685597545071641,
+      "recall@1000": 0.4866666666666667,
+      "recall@100": 0.28,
+      "success@10": 0.11333333333333333
+    },
+    "dev_metrics": {
+      "ndcg@1000": 0.160827087499083,
+      "mrr@1000": 0.10621272900239928,
+      "recall@1000": 0.49333333333333335,
+      "recall@100": 0.26,
+      "success@10": 0.12
+    },
+    "dev_bootstrap_vs_fixed": {
+      "mean_diff": 0.008079282511606778,
+      "ci_lower": 0.0007514008081005492,
+      "ci_upper": 0.0192286741428368,
+      "p_value": 0.0712
+    }
+  },
+  "e8_learned_5fold_cv": {
+    "fixed_baseline_ndcg": 0.14627666312281645,
+    "e8_main_text_only": {
+      "ndcg@1000": 0.13664925384758586,
+      "mrr@1000": 0.07989409196442314,
+      "recall@1000": 0.47,
+      "bootstrap_vs_fixed": {
+        "mean_diff": -0.009627409275230592,
+        "ci_lower": -0.019893907895377178,
+        "ci_upper": -0.00043443017895853546,
+        "p_value": 0.0541
+      },
+      "feature_importances": {
+        "word_count": 0.0,
+        "hedge_count": 0.04703858376525218,
+        "hedge_density": 0.14036064452079283,
+        "negation_present": 0.0011991791480031708,
+        "bm25_top1_score": 0.08402691684716182,
+        "bm25_gap": 0.10986989478473094,
+        "dense_top1_score": 0.4976984526667908,
+        "dense_gap": 0.09640524307570585,
+        "top20_jaccard": 0.023401085191562435,
+        "top1_agree": 0.0
+      },
+      "dev_subset_ndcg": 0.14238689645898947
+    },
+    "e8_ablation_gold_annotations": {
+      "ndcg@1000": 0.13402911271654852,
+      "mrr@1000": 0.07662529960785963,
+      "recall@1000": 0.47,
+      "bootstrap_vs_fixed": {
+        "mean_diff": -0.012247550406267932,
+        "ci_lower": -0.02159464154318154,
+        "ci_upper": -0.004543404414060968,
+        "p_value": 0.0066
+      }
+    }
+  }
+}

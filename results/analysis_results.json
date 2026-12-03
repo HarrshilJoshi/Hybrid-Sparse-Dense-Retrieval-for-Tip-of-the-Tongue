@@ -1,0 +1,410 @@
+{
+  "stratified_breakdown": {
+    "Query Length: Short (<=60 words)": {
+      "num_queries": 15,
+      "bm25_ndcg": 0.17766581941581627,
+      "dense_ndcg": 0.09086030862001278,
+      "hybrid_ndcg": 0.19224260655774486,
+      "oracle_ndcg": 0.23457567210635247,
+      "recall100": {
+        "bm25": 0.26666666666666666,
+        "dense": 0.3333333333333333,
+        "hybrid": 0.4666666666666667
+      },
+      "recall1000": {
+        "bm25": 0.4,
+        "dense": 0.3333333333333333,
+        "hybrid": 0.5333333333333333
+      },
+      "hybrid_vs_bm25_boot": "+0.0146 (p=0.664)"
+    },
+    "Query Length: Medium (61-120 words)": {
+      "num_queries": 58,
+      "bm25_ndcg": 0.08860608899924018,
+      "dense_ndcg": 0.06417745789306865,
+      "hybrid_ndcg": 0.10574602659292895,
+      "oracle_ndcg": 0.13626115739065206,
+      "recall100": {
+        "bm25": 0.15517241379310345,
+        "dense": 0.15517241379310345,
+        "hybrid": 0.22413793103448276
+      },
+      "recall1000": {
+        "bm25": 0.39655172413793105,
+        "dense": 0.3275862068965517,
+        "hybrid": 0.5
+      },
+      "hybrid_vs_bm25_boot": "+0.0171 (p=0.156)"
+    },
+    "Query Length: Long (>120 words)": {
+      "num_queries": 77,
+      "bm25_ndcg": 0.15666281236003565,
+      "dense_ndcg": 0.09361923440869782,
+      "hybrid_ndcg": 0.17323475279416647,
+      "oracle_ndcg": 0.2004913501300904,
+      "recall100": {
+        "bm25": 0.18181818181818182,
+        "dense": 0.18181818181818182,
+        "hybrid": 0.23376623376623376
+      },
+      "recall1000": {
+        "bm25": 0.4155844155844156,
+        "dense": 0.3246753246753247,
+        "hybrid": 0.4935064935064935
+      },
+      "hybrid_vs_bm25_boot": "+0.0166 (p=0.106)"
+    },
+    "Hedge Count: Zero (0 hedges)": {
+      "num_queries": 29,
+      "bm25_ndcg": 0.2041104262759222,
+      "dense_ndcg": 0.1045257524936729,
+      "hybrid_ndcg": 0.2117441037874518,
+      "oracle_ndcg": 0.24469827383010098,
+      "recall100": {
+        "bm25": 0.3103448275862069,
+        "dense": 0.2413793103448276,
+        "hybrid": 0.3448275862068966
+      },
+      "recall1000": {
+        "bm25": 0.4827586206896552,
+        "dense": 0.27586206896551724,
+        "hybrid": 0.5172413793103449
+      },
+      "hybrid_vs_bm25_boot": "+0.0076 (p=0.764)"
+    },
+    "Hedge Count: Moderate (1-2 hedges)": {
+      "num_queries": 58,
+      "bm25_ndcg": 0.1535392245101635,
+      "dense_ndcg": 0.07960697580744594,
+      "hybrid_ndcg": 0.166420432529948,
+      "oracle_ndcg": 0.19752698880165545,
+      "recall100": {
+        "bm25": 0.20689655172413793,
+        "dense": 0.1724137931034483,
+        "hybrid": 0.27586206896551724
+      },
+      "recall1000": {
+        "bm25": 0.4482758620689655,
+        "dense": 0.3448275862068966,
+        "hybrid": 0.5344827586206896
+      },
+      "hybrid_vs_bm25_boot": "+0.0129 (p=0.317)"
+    },
+    "Hedge Count: High (>=3 hedges)": {
+      "num_queries": 63,
+      "bm25_ndcg": 0.08004285113213797,
+      "dense_ndcg": 0.07373693360983377,
+      "hybrid_ndcg": 0.10417492871958386,
+      "oracle_ndcg": 0.13185398220160519,
+      "recall100": {
+        "bm25": 0.09523809523809523,
+        "dense": 0.1746031746031746,
+        "hybrid": 0.19047619047619047
+      },
+      "recall1000": {
+        "bm25": 0.3333333333333333,
+        "dense": 0.3333333333333333,
+        "hybrid": 0.4603174603174603
+      },
+      "hybrid_vs_bm25_boot": "+0.0241 (p=0.002)"
+    },
+    "Negation Present: Yes": {
+      "num_queries": 69,
+      "bm25_ndcg": 0.1301680666042629,
+      "dense_ndcg": 0.07560198285748987,
+      "hybrid_ndcg": 0.13968287608845056,
+      "oracle_ndcg": 0.17426255361239898,
+      "recall100": {
+        "bm25": 0.17391304347826086,
+        "dense": 0.15942028985507245,
+        "hybrid": 0.2608695652173913
+      },
+      "recall1000": {
+        "bm25": 0.43478260869565216,
+        "dense": 0.3188405797101449,
+        "hybrid": 0.5072463768115942
+      },
+      "hybrid_vs_bm25_boot": "+0.0095 (p=0.286)"
+    },
+    "Negation Present: No": {
+      "num_queries": 81,
+      "bm25_ndcg": 0.13438988159533063,
+      "dense_ndcg": 0.087374585424705,
+      "hybrid_ndcg": 0.15701069328152817,
+      "oracle_ndcg": 0.18315432062980913,
+      "recall100": {
+        "bm25": 0.18518518518518517,
+        "dense": 0.20987654320987653,
+        "hybrid": 0.24691358024691357
+      },
+      "recall1000": {
+        "bm25": 0.38271604938271603,
+        "dense": 0.3333333333333333,
+        "hybrid": 0.49382716049382713
+      },
+      "hybrid_vs_bm25_boot": "+0.0226 (p=0.070)"
+    },
+    "Annotation: Plot Present": {
+      "num_queries": 91,
+      "bm25_ndcg": 0.15917018954976925,
+      "dense_ndcg": 0.08375109692453712,
+      "hybrid_ndcg": 0.16836607505794607,
+      "oracle_ndcg": 0.20606473795667934,
+      "recall100": {
+        "bm25": 0.1978021978021978,
+        "dense": 0.18681318681318682,
+        "hybrid": 0.26373626373626374
+      },
+      "recall1000": {
+        "bm25": 0.3956043956043956,
+        "dense": 0.31868131868131866,
+        "hybrid": 0.4945054945054945
+      },
+      "hybrid_vs_bm25_boot": "+0.0092 (p=0.420)"
+    },
+    "Annotation: Scene Present": {
+      "num_queries": 129,
+      "bm25_ndcg": 0.1389251923716806,
+      "dense_ndcg": 0.08360384601203814,
+      "hybrid_ndcg": 0.152782339329062,
+      "oracle_ndcg": 0.18590444456438499,
+      "recall100": {
+        "bm25": 0.18604651162790697,
+        "dense": 0.17829457364341086,
+        "hybrid": 0.2558139534883721
+      },
+      "recall1000": {
+        "bm25": 0.4186046511627907,
+        "dense": 0.3178294573643411,
+        "hybrid": 0.5038759689922481
+      },
+      "hybrid_vs_bm25_boot": "+0.0139 (p=0.116)"
+    },
+    "Annotation: Negation Present": {
+      "num_queries": 15,
+      "bm25_ndcg": 0.09839267105353636,
+      "dense_ndcg": 0.07421421526738033,
+      "hybrid_ndcg": 0.09934647894808407,
+      "oracle_ndcg": 0.16505933772020304,
+      "recall100": {
+        "bm25": 0.2,
+        "dense": 0.06666666666666667,
+        "hybrid": 0.26666666666666666
+      },
+      "recall1000": {
+        "bm25": 0.4666666666666667,
+        "dense": 0.13333333333333333,
+        "hybrid": 0.5333333333333333
+      },
+      "hybrid_vs_bm25_boot": "+0.0010 (p=0.937)"
+    },
+    "Annotation: Hedging Present": {
+      "num_queries": 134,
+      "bm25_ndcg": 0.1263452172503685,
+      "dense_ndcg": 0.08361718819130066,
+      "hybrid_ndcg": 0.14545850585574538,
+      "oracle_ndcg": 0.17505199564226787,
+      "recall100": {
+        "bm25": 0.17164179104477612,
+        "dense": 0.1865671641791045,
+        "hybrid": 0.2462686567164179
+      },
+      "recall1000": {
+        "bm25": 0.39552238805970147,
+        "dense": 0.3283582089552239,
+        "hybrid": 0.4925373134328358
+      },
+      "hybrid_vs_bm25_boot": "+0.0191 (p=0.021)"
+    },
+    "Annotation: Comparison/Relative": {
+      "num_queries": 24,
+      "bm25_ndcg": 0.14282509239761243,
+      "dense_ndcg": 0.0505230970850479,
+      "hybrid_ndcg": 0.13593504797930758,
+      "oracle_ndcg": 0.16365398639435524,
+      "recall100": {
+        "bm25": 0.16666666666666666,
+        "dense": 0.125,
+        "hybrid": 0.16666666666666666
+      },
+      "recall1000": {
+        "bm25": 0.5416666666666666,
+        "dense": 0.3333333333333333,
+        "hybrid": 0.5833333333333334
+      },
+      "hybrid_vs_bm25_boot": "-0.0069 (p=0.777)"
+    }
+  },
+  "case_studies": [
+    {
+      "case_type": "Hybrid Synergistic Win",
+      "query_id": "1008",
+      "title": "Scary movie set in Louisiana, 70\u2019s or 80\u2019s",
+      "text_snippet": "I saw it on TV during the 70\u2019s or 80\u2019s. It was in English, and in color. I don\u2019t remember the actors or much about the plot. It was a scary movie set in Louisiana. There was a killer, and an old house with a barn behind it. The killer murdered somebo",
+      "word_count": 85,
+      "hedge_count": 1,
+      "negation": false,
+      "gold_doc_id": "37397687",
+      "gold_title": "The Evictors",
+      "ranks": {
+        "BM25": "Rank 21",
+        "Dense": "Rank 36",
+        "Hybrid": "Rank 3"
+      },
+      "top3": {
+        "BM25": [
+          "The Expert (1995 film)",
+          "Swamp Women",
+          "Buddhas barn"
+        ],
+        "Dense": [
+          "Ghost Catchers",
+          "Horror Rises from the Tomb",
+          "Boardinghouse (film)"
+        ],
+        "Hybrid": [
+          "Scary Movie",
+          "The Expert (1995 film)",
+          "The Evictors"
+        ]
+      }
+    },
+    {
+      "case_type": "BM25 Dominates (Dense Fails)",
+      "query_id": "252",
+      "title": "A movie about a young girl being kidnapped and forced to dance in a club, but everytime she\u2026",
+      "text_snippet": "A movie about a young girl being kidnapped and forced to dance in a club, but everytime she dances she imagines she\u2019s in a different world to escape real life. This movie I saw approximately 3 years ago(2012) It was an English, color movie that descr",
+      "word_count": 238,
+      "hedge_count": 2,
+      "negation": true,
+      "gold_doc_id": "21843425",
+      "gold_title": "Sucker Punch (2011 film)",
+      "ranks": {
+        "BM25": "Rank 1",
+        "Dense": "Not in Top-1000",
+        "Hybrid": "Rank 2"
+      },
+      "top3": {
+        "BM25": [
+          "Sucker Punch (2011 film)",
+          "Pecadora (TV series)",
+          "Battle Girl High School"
+        ],
+        "Dense": [
+          "The Ballerina",
+          "Dance, Girl, Dance",
+          "Dance Camp"
+        ],
+        "Hybrid": [
+          "Party Girl (1995 film)",
+          "Sucker Punch (2011 film)",
+          "Pecadora (TV series)"
+        ]
+      }
+    },
+    {
+      "case_type": "Dense Dominates (BM25 Fails)",
+      "query_id": "766",
+      "title": "Children\u2019s Animated movie about talking monkeys who are told to never go below the trees",
+      "text_snippet": "Ok I have no clue what this movie is called but I do know it came out in the late 90\u2019s early 2000\u2019s. It is about a young monkey(capuchin) who is told to never leave the tree tops. The monkey\u2019s are human like in that they talk, wear clothes, and have ",
+      "word_count": 176,
+      "hedge_count": 4,
+      "negation": true,
+      "gold_doc_id": "20697583",
+      "gold_title": "A Monkey's Tale",
+      "ranks": {
+        "BM25": "Not in Top-1000",
+        "Dense": "Rank 1",
+        "Hybrid": "Rank 30"
+      },
+      "top3": {
+        "BM25": [
+          "Nickelodeon (film)",
+          "Blue City (film)",
+          "Happy Tree Friends"
+        ],
+        "Dense": [
+          "A Monkey's Tale",
+          "My Friend the Monkey",
+          "Monkey Kingdom"
+        ],
+        "Hybrid": [
+          "Happy Tree Friends",
+          "Nickelodeon (film)",
+          "Blue City (film)"
+        ]
+      }
+    },
+    {
+      "case_type": "Total Retrieval Failure",
+      "query_id": "168",
+      "title": "Ally Sheedy and Son Romance ?",
+      "text_snippet": "I was in the breakroom last night between 7 and 9 when I saw a bit of a movie/tv move/tv show with Ally Sheedy sitting across a (restaurant?) table talking to a much younger character. They begin speaking in French and he is telling her that he doesn",
+      "word_count": 120,
+      "hedge_count": 0,
+      "negation": true,
+      "gold_doc_id": "58324133",
+      "gold_title": "Full Circle (2013 TV series)",
+      "ranks": {
+        "BM25": "Not in Top-1000",
+        "Dense": "Not in Top-1000",
+        "Hybrid": "Not in Top-1000"
+      },
+      "top3": {
+        "BM25": [
+          "Blue City (film)",
+          "Pilot (Will & Grace)",
+          "Danger Zone (Grey's Anatomy)"
+        ],
+        "Dense": [
+          "She's a Sweetheart",
+          "Shall We Kiss?",
+          "In a Relationship"
+        ],
+        "Hybrid": [
+          "Ally Was Screaming",
+          "Blue City (film)",
+          "Pilot (Will & Grace)"
+        ]
+      }
+    },
+    {
+      "case_type": "High Hedging Recovery",
+      "query_id": "649",
+      "title": "Movie about building a computer (2000-2008)",
+      "text_snippet": "The movie in question is about an undertaker team of friends trying to build the prrfect computer fort he future. The first tries are a failure but they soon come up with the idea of virtual input/output with some (power-like) gloves and holographic ",
+      "word_count": 124,
+      "hedge_count": 4,
+      "negation": true,
+      "gold_doc_id": "357715",
+      "gold_title": "The First $20 Million Is Always the Hardest",
+      "ranks": {
+        "BM25": "Rank 1",
+        "Dense": "Rank 184",
+        "Hybrid": "Rank 1"
+      },
+      "top3": {
+        "BM25": [
+          "The First $20 Million Is Always the Hardest",
+          "Trespass (1992 film)",
+          "Growing Up in the Universe"
+        ],
+        "Dense": [
+          "Prototype (1992 film)",
+          "Hardware (film)",
+          "Computer Warriors"
+        ],
+        "Hybrid": [
+          "The First $20 Million Is Always the Hardest",
+          "P.U.N.K.S.",
+          "Prototype (1992 film)"
+        ]
+      }
+    }
+  ],
+  "plot_paths": [
+    "C:\\Users\\joshi\\Desktop\\COLLEGE DOCS\\7th Sem\\IR\\Project\\results\\fig1_system_comparison.png",
+    "C:\\Users\\joshi\\Desktop\\COLLEGE DOCS\\7th Sem\\IR\\Project\\results\\fig2_stratified_analysis.png",
+    "C:\\Users\\joshi\\Desktop\\COLLEGE DOCS\\7th Sem\\IR\\Project\\results\\fig3_oracle_headroom_curve.png"
+  ]
+}
