@@ -1,0 +1,97 @@
+# Configuration file for TREC Tip-of-the-Tongue Retrieval System
+seed: 42
+
+paths:
+  base_dir: "."
+  data_dir: "data"
+  corpus_jsonl: "data/corpus.jsonl"
+  train_queries: "data/train/queries.jsonl"
+  train_qrels: "data/train/qrel.txt"
+  dev_queries: "data/dev/queries.jsonl"
+  dev_qrels: "data/dev/qrel.txt"
+  test_queries: "data/test/queries.jsonl"
+  test_qrels: "data/test_qrels.txt"
+  index_dir: "index"
+  bm25_index_dir: "index/lucene-index-tot"
+  bge_m3_index_dir: "index/bge_m3"
+  embeddings_dir: "embeddings"
+  runs_dir: "runs"
+  results_dir: "results"
+  official_runs_dir: "data/official_runs"
+
+bm25:
+  k1: 0.8
+  b: 1.0
+  top_k: 1000
+
+minilm:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  max_seq_length: 256
+  max_chars: 1000
+  top_k: 1000
+
+bge_m3:
+  model_name: "BAAI/bge-m3"
+  passage_word_size: 200
+  passage_word_overlap: 50
+  prepend_title: true
+  max_passages_per_doc: null
+  max_seq_length: 512
+  batch_size: 32
+  embedding_dim: 1024
+  normalize_embeddings: true
+  top_passages: 3000
+  top_docs: 1000
+  aggregation: "max"  # "max" or "mean_top2"
+  faiss_index_type: "flat"  # "flat", "ivf", "hnsw"
+  quantize: false
+
+fusion:
+  rrf_k_grid: [10, 30, 60, 100]
+  alpha_grid: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  default_k: 10
+  default_alpha: 0.6
+  top_k: 1000
+
+adaptive_fusion:
+  cv_folds: 5
+  models:
+    - "decision_tree"
+    - "random_forest"
+    - "gradient_boosting"
+  feature_sets:
+    - "uncertainty_only"
+    - "retrieval_only"
+    - "combined"
+
+ltr:
+  candidate_k: 500
+  top_k: 1000
+  objective: "lambdarank"
+  eval_metric: "ndcg"
+  learning_rate: 0.03
+  n_estimators: 100
+  num_leaves: 15
+  min_data_in_leaf: 20
+  reg_alpha: 1.0
+  reg_lambda: 5.0
+  subsample: 0.8
+  colsample_bytree: 0.8
+  early_stopping_rounds: 15
+  cv_folds: 5
+
+colbert:
+  enabled: false
+  model_name: "colbert-ir/colbertv2.0"
+  diagnostic_top_k: 100
+
+eval:
+  max_k: 1000
+  num_bootstrap_resamples: 10000
+  metrics:
+    - "ndcg@1000"
+    - "mrr@1000"
+    - "recall@1000"
+    - "recall@100"
+    - "success@10"
+

@@ -1,0 +1,39 @@
+# Large data, index, and run artifacts
+data/
+index/
+embeddings/
+runs/
+run_all.bat
+Prompt and preview/
+*.faiss
+*.tar.gz
+*.zip
+*.whl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+venv/
+.venv/
+env/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX build artifacts (except pdf)
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.toc
+report/*.fdb_latexmk
+report/*.fls
+report/*.synctex.gz

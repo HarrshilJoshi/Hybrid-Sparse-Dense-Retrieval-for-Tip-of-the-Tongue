@@ -1,0 +1,11 @@
+pyserini
+sentence-transformers
+torch
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+tqdm
+pytest
+requests
